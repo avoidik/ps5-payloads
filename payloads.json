@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-11-29T09:34:36.783Z",
+  "generated_at": "2026-11-29T09:54:27.032Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -299,6 +299,19 @@
       "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
       "source": "https://github.com/zerodayofficial/NoUpdate",
       "last_update": "2026-11-21T11:36:25Z",
+      "release_type": "stable"
+    },
+    {
+      "id": "gtavi-fps-unlocker",
+      "name": "GTA VI FPS Unlocker",
+      "filename": "GTAVI.UnlockFPS_v1.18.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf",
+      "description": "Unlocks the 30 FPS cap in Grand Theft Auto VI, fixes game speed above 30 FPS and sets the internal render scale (TAA2U, or PSSR on PS5 Pro), in memory only. Load it before starting the game. For PPSA01547, PPSA29660 and PPSA38500, game version 01.002.001. Settings in /data/gtavi-unlockfps/fps.txt; expect higher CPU temperatures.",
+      "version": "v1.18",
+      "category": "Game Patches",
+      "checksum": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "last_update": "2026-11-28T15:46:00Z",
       "release_type": "stable"
     },
     {
