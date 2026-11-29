@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-11-29T07:26:29.139Z",
+  "generated_at": "2026-11-29T09:30:15.181Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -286,6 +286,19 @@
       "checksum": "4d4ec0fc2b436d7be3e9d573dc63e6c94c64eac0d72c08aa15fe54446a19201f",
       "source": "https://github.com/quer3q/kraken-mount",
       "last_update": "2026-11-27T16:52:15Z",
+      "release_type": "stable"
+    },
+    {
+      "id": "noupdate",
+      "name": "NoUpdate",
+      "filename": "NoUpdate.elf",
+      "url": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
+      "description": "Removes the \"Update Required\" block that can stop installed games from launching after the console has seen a game update, for the whole library at once. Patches the check in memory (reload after each reboot) and edits affected game metadata, backing up the originals first. Restart the console once after the first run.",
+      "version": "v1.0.0",
+      "category": "Utilities",
+      "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
+      "source": "https://github.com/zerodayofficial/NoUpdate",
+      "last_update": "2026-11-21T11:36:25Z",
       "release_type": "stable"
     },
     {
