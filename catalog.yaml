@@ -101,18 +101,6 @@ payloads:
       repo: Phoenixx1202/LegacyJB
       asset: '^LegacyJB(_[\d.]+)?\.elf$'
 
-  - id: spectrum-library
-    enabled: false  # not working at the moment; re-enable once updated
-    name: Spectrum Library
-    category: Content Managers
-    description: Native content manager for browsing and downloading supported game files.
-    requires: [legacyjb]
-    extension: .elf
-    source:
-      type: github
-      repo: Phoenixx1202/Spectrum-Library
-      asset: '^SpectrumLibrary_[\d.]+\.elf$'
-
   - id: ps5-account-tools
     name: PS5 Account Tools
     category: Utilities
