@@ -627,3 +627,17 @@ payloads:
       type: github
       repo: quer3q/kraken-mount
       asset: '^kraken-mount\.elf$'
+
+  - id: noupdate
+    name: NoUpdate
+    category: Utilities
+    description: >-
+      Removes the "Update Required" block that can stop installed games from launching after the
+      console has seen a game update, for the whole library at once. Patches the check in memory
+      (reload after each reboot) and edits affected game metadata, backing up the originals first.
+      Restart the console once after the first run.
+    extension: .elf
+    source:
+      type: github
+      repo: zerodayofficial/NoUpdate
+      asset: '^NoUpdate\.elf$'
