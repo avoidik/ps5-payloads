@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-11-29T09:54:27.032Z",
+  "generated_at": "2026-11-29T10:14:33.015Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -312,6 +312,19 @@
       "checksum": "40f4d7ca51a641efaab82b9b16df72c4c1aef6e8e8e106cdbb982eb36fb5a95f",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "last_update": "2026-11-28T15:46:00Z",
+      "release_type": "stable"
+    },
+    {
+      "id": "vi-patch",
+      "name": "VI-Patch",
+      "filename": "vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.6/vi-patch.elf",
+      "description": "Patches for Grand Theft Auto VI (PPSA38500, game version 01.002.001): 60 or 40 FPS, 1080p or 720p rendering, PS5 Pro preset, ultrawide, weather fix, first person, close-game fix and more. Load it before starting the game. 60 FPS and the weather fix are on by default; choose patches in /data/vi-patch/vipatch.txt.",
+      "version": "v1.6",
+      "category": "Game Patches",
+      "checksum": "3f62f1ccf8afba62bb2ebb7c8c4de74e0b0584eec1d5e75f4764c7ccbc7facf6",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "last_update": "2026-11-29T03:27:19Z",
       "release_type": "stable"
     },
     {
