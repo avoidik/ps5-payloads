@@ -643,3 +643,17 @@ payloads:
       type: github
       repo: HSgod/ps5-fpsunlocker-gta6
       asset: '^GTAVI\.UnlockFPS_v[\d.]+\.elf$'
+
+  - id: vi-patch
+    name: VI-Patch
+    category: Game Patches
+    description: >-
+      Patches for Grand Theft Auto VI (PPSA38500, game version 01.002.001): 60 or 40 FPS, 1080p or
+      720p rendering, PS5 Pro preset, ultrawide, weather fix, first person, close-game fix and more.
+      Load it before starting the game. 60 FPS and the weather fix are on by default; choose patches
+      in /data/vi-patch/vipatch.txt.
+    extension: .elf
+    source:
+      type: github
+      repo: ZiZc3/VI-Patch
+      asset: '^vi-patch\.elf$'
