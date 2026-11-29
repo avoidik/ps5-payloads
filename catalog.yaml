@@ -629,3 +629,17 @@ payloads:
       type: github
       repo: zerodayofficial/NoUpdate
       asset: '^NoUpdate\.elf$'
+
+  - id: gtavi-fps-unlocker
+    name: GTA VI FPS Unlocker
+    category: Game Patches
+    description: >-
+      Unlocks the 30 FPS cap in Grand Theft Auto VI, fixes game speed above 30 FPS and sets the
+      internal render scale (TAA2U, or PSSR on PS5 Pro), in memory only. Load it before starting the
+      game. For PPSA01547, PPSA29660 and PPSA38500, game version 01.002.001. Settings in
+      /data/gtavi-unlockfps/fps.txt; expect higher CPU temperatures.
+    extension: .elf
+    source:
+      type: github
+      repo: HSgod/ps5-fpsunlocker-gta6
+      asset: '^GTAVI\.UnlockFPS_v[\d.]+\.elf$'
