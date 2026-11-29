@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-11-29T09:30:15.181Z",
+  "generated_at": "2026-11-29T09:34:36.783Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -315,16 +315,6 @@
       "source": "https://github.com/saawant12/orbit-store-ps5",
       "catalog": "Orbit Store",
       "catalog_url": "https://raw.githubusercontent.com/saawant12/orbit-store-ps5/refs/heads/main/payloads.json"
-    }
-  ],
-  "inactive": [
-    {
-      "name": "Spectrum Library",
-      "description": "Native content manager for browsing and downloading supported game files.",
-      "category": "Content Managers",
-      "requires": "LegacyJB",
-      "source": "https://github.com/Phoenixx1202/Spectrum-Library",
-      "release_type": "inactive"
     }
   ],
   "downloads": [
