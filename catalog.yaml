@@ -657,3 +657,16 @@ payloads:
       type: github
       repo: ZiZc3/VI-Patch
       asset: '^vi-patch\.elf$'
+
+  - id: kstuff-ng
+    name: kstuff-ng
+    category: Jailbreak
+    description: >-
+      Next generation of kstuff, the kernel payload behind homebrew and fake package (FPKG) support,
+      for firmware 1.00 to 13.60, including FPKG installation on 12.00 to 13.60. Beta.
+    extension: .elf
+    source:
+      type: github
+      repo: EchoStretch/kstuff-ng
+      asset: '^kstuff\.elf$'
+      prerelease: true
