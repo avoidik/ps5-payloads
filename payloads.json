@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-01T15:30:36.613Z",
+  "generated_at": "2026-12-02T02:26:56.769Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-13.0.16.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.16/ps5upload-13.0.16.elf",
+      "filename": "ps5upload-13.0.17.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.17/ps5upload-13.0.17.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v13.0.16",
+      "version": "v13.0.17",
       "category": "Utilities",
-      "checksum": "c3c02d7333969781eacd3415d4e404ed37048c32818f54fd4dbef690f752bd60",
+      "checksum": "2a9bdd7081555db0c8d5921b1d60ec79ef4c04dd4781e4d65824a844d7a8a6b4",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-01T04:42:45Z",
+      "last_update": "2026-12-02T00:58:36Z",
       "release_type": "stable"
     },
     {
@@ -318,26 +318,26 @@
       "id": "vi-patch",
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
       "description": "Patches for Grand Theft Auto VI (PPSA38500, game version 01.002.001): 60 or 40 FPS, 1080p or 720p rendering, PS5 Pro preset, ultrawide, weather fix, first person, close-game fix and more. Load it before starting the game. 60 FPS and the weather fix are on by default; choose patches in /data/vi-patch/vipatch.txt.",
-      "version": "v1.8",
+      "version": "v1.9",
       "category": "Game Patches",
-      "checksum": "d29cb6e283ec9a23baefe02696c6885bccea960e841141611678450d0ed64d06",
+      "checksum": "42d1d52c60ed69eb5b3e9470e4635f28bd6ab51d18975e0fa9d2dbb1c3e48994",
       "source": "https://github.com/ZiZc3/VI-Patch",
-      "last_update": "2026-12-01T06:57:33Z",
+      "last_update": "2026-12-01T19:58:35Z",
       "release_type": "stable"
     },
     {
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.01/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
       "description": "Next generation of kstuff, the kernel payload behind homebrew and fake package (FPKG) support, for firmware 1.00 to 13.60, including FPKG installation on 12.00 to 13.60. Beta.",
-      "version": "v1.01",
+      "version": "v1.02",
       "category": "Jailbreak",
-      "checksum": "44eccc2eb8e7869f5d89bb0092970ba1ef9aa0a66f7d31c46c68ba533b69a44c",
+      "checksum": "8c98e80dd2d8f36aadec31cfffc6cd11ca461e8fe5d12c14c4fc8d352d881b3c",
       "source": "https://github.com/EchoStretch/kstuff-ng",
-      "last_update": "2026-11-30T20:01:31Z",
+      "last_update": "2026-12-02T00:31:12Z",
       "release_type": "stable"
     },
     {
