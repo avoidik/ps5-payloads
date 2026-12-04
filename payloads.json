@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-04T07:55:27.353Z",
+  "generated_at": "2026-12-04T20:49:44.842Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-13.1.1.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.1/ps5upload-13.1.1.elf",
+      "filename": "ps5upload-13.1.2.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v13.1.1",
+      "version": "v13.1.2",
       "category": "Utilities",
-      "checksum": "2b232b218a1d980ce307e8ff360cfd08e0cecaaa55a180a01a2f00f91b54b7b9",
+      "checksum": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-04T07:38:03Z",
+      "last_update": "2026-12-04T11:13:19Z",
       "release_type": "stable"
     },
     {
@@ -318,13 +318,13 @@
       "id": "vi-patch",
       "name": "VI-Patch",
       "filename": "vi-patch.elf",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.3/vi-patch.elf",
       "description": "Patches for Grand Theft Auto VI (PPSA38500, game version 01.002.001): 60 or 40 FPS, 1080p or 720p rendering, PS5 Pro preset, ultrawide, weather fix, first person, close-game fix and more. Load it before starting the game. 60 FPS and the weather fix are on by default; choose patches in /data/vi-patch/vipatch.txt.",
-      "version": "v1.9.2",
+      "version": "v1.9.3",
       "category": "Game Patches",
-      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
+      "checksum": "58eeca5798b58d480a256283c4814877fc721faddb09ea8dcdd4e72c6778785a",
       "source": "https://github.com/ZiZc3/VI-Patch",
-      "last_update": "2026-12-03T19:37:21Z",
+      "last_update": "2026-12-04T17:08:58Z",
       "release_type": "stable"
     },
     {
