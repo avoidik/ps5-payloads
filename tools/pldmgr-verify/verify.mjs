@@ -20,7 +20,7 @@ import path from 'node:path';
 
 // Payload Manager release to test against; bump deliberately
 const PLDMGR_REPO = 'https://github.com/itsPLK/ps5-payload-manager.git';
-const PLDMGR_REF = 'v0.6.5';
+const PLDMGR_REF = 'v0.6.6';
 const CA_BUNDLE = '/etc/ssl/certs/ca-certificates.crt';
 const LIST_FIELDS = ['id', 'name', 'filename', 'url', 'description', 'version', 'category', 'checksum', 'last_update', 'source'];
 const PLDMGR_SOURCES = ['sources.c', 'repository.c', 'slot.c', 'json_helpers.c', 'utils.c', 'sha256.c'];
