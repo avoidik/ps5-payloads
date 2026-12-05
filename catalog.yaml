@@ -670,3 +670,30 @@ payloads:
       repo: EchoStretch/kstuff-ng
       asset: '^kstuff\.elf$'
       prerelease: true
+
+  - id: ps5-mvfg
+    name: ps5-mvfg (frame generation)
+    category: Game Patches
+    description: >-
+      Frame generation for the game at version 01.002.001: 40 to 120 fps on a 120 Hz screen, 30 to
+      60 otherwise, with MOTION, FSR3 or LSFG and built-in game patches. This auto-launcher build stays
+      resident and arms every game launch until restart; send it with the game closed. Menu: L1 + R1
+      + touchpad. Needs kstuff; LSFG needs your own Lossless.dll in /data/ps5-lsfg/.
+    extension: .elf
+    source:
+      type: github
+      repo: Swordpdf/ps5-mvfg
+      asset: '^auto-mvfg120\.elf$'
+
+  - id: ps5-mvfg-once
+    name: ps5-mvfg (frame generation, one launch)
+    category: Game Patches
+    description: >-
+      The same frame generation, menu and settings as the auto-launcher, but for one game launch
+      only: send it with the game closed, then start the game. Needs kstuff; LSFG needs your own
+      Lossless.dll in /data/ps5-lsfg/.
+    extension: .elf
+    source:
+      type: github
+      repo: Swordpdf/ps5-mvfg
+      asset: '^mvfg120\.elf$'
