@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-05T07:44:50.022Z",
+  "generated_at": "2026-12-05T11:57:41.139Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -341,6 +341,32 @@
       "release_type": "stable"
     },
     {
+      "id": "ps5-mvfg",
+      "name": "ps5-mvfg (frame generation)",
+      "filename": "auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "description": "Frame generation for the game at version 01.002.001: 40 to 120 fps on a 120 Hz screen, 30 to 60 otherwise, with MOTION, FSR3 or LSFG and built-in game patches. This auto-launcher build stays resident and arms every game launch until restart; send it with the game closed. Menu: L1 + R1 + touchpad. Needs kstuff; LSFG needs your own Lossless.dll in /data/ps5-lsfg/.",
+      "version": "v0.9",
+      "category": "Game Patches",
+      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "last_update": "2026-12-04T22:43:11Z",
+      "release_type": "stable"
+    },
+    {
+      "id": "ps5-mvfg-once",
+      "name": "ps5-mvfg (frame generation, one launch)",
+      "filename": "mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
+      "description": "The same frame generation, menu and settings as the auto-launcher, but for one game launch only: send it with the game closed, then start the game. Needs kstuff; LSFG needs your own Lossless.dll in /data/ps5-lsfg/.",
+      "version": "v0.9",
+      "category": "Game Patches",
+      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "last_update": "2026-12-04T22:43:11Z",
+      "release_type": "stable"
+    },
+    {
       "name": "Orbit Store (Beta)",
       "filename": "orbit_store.elf",
       "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
@@ -568,13 +594,13 @@
       "id": "ampr-emu-ng",
       "name": "AMPR Emu NG",
       "file": "libSceAmpr.sprx",
-      "download": "https://github.com/quer3q/ampr-emu-ng/releases/download/v0.5.1/libSceAmpr.sprx",
+      "download": "https://github.com/quer3q/ampr-emu-ng/releases/download/v0.5.2/libSceAmpr.sprx",
       "description": "Hard fork of the APR Emu library (libSceAmpr.sprx) aimed at performance and stability with zstd and LZ4 converted games. Not a payload: copy libSceAmpr.sprx into the game's fakelib/ folder, mount the game with ShadowMountPlus and turn off its fakelib update setting.",
-      "version": "v0.5.1",
+      "version": "v0.5.2",
       "category": "Emulators",
-      "checksum": "7ca61afc444f0b44d2f005506dde16cb43e74dae4b1e045323b291b8db1c3d5d",
+      "checksum": "149c46321d93d24cda4833c9892228bc1c3ae94cc623390a55360ce4d524d1d4",
       "source": "https://github.com/quer3q/ampr-emu-ng",
-      "last_update": "2026-11-23T19:36:39Z",
+      "last_update": "2026-12-05T11:10:37Z",
       "release_type": "stable"
     },
     {
