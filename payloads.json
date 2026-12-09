@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-08T18:24:07.078Z",
+  "generated_at": "2026-12-09T11:20:22.708Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-13.1.18.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.18/ps5upload-13.1.18.elf",
+      "filename": "ps5upload-13.1.20.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v13.1.18",
+      "version": "v13.1.20",
       "category": "Utilities",
-      "checksum": "3a6380953e4b81642b08e9886f658ba76ebd34c88d408c1f262b52e36b85dfe5",
+      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-08T13:34:08Z",
+      "last_update": "2026-12-08T23:47:57Z",
       "release_type": "stable"
     },
     {
