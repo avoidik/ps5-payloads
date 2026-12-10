@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-10T03:00:12.825Z",
+  "generated_at": "2026-12-10T22:41:55.007Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-13.1.22.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/ps5upload-13.1.22.elf",
+      "filename": "ps5upload-13.1.26.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/ps5upload-13.1.26.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v13.1.22",
+      "version": "v13.1.26",
       "category": "Utilities",
-      "checksum": "bee91202e62a6e91c247fbfbc0f6530ecc6bfeb1884ac987e86de9fd059e4aac",
+      "checksum": "fdfd94e3ce1815476352b66e14280298053fa8e81c89e00716d1a81b6eec4191",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-10T01:26:00Z",
+      "last_update": "2026-12-10T22:12:43Z",
       "release_type": "stable"
     },
     {
@@ -279,13 +279,13 @@
       "id": "kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
       "description": "Minimalist game mounter: finds debug FPKG .pkg files and game folders (plain, or packed with zstd or LZ4) on the internal SSD and USB or extended drives and adds each to the home screen. Bundles ampr-emu-ng. Web panel on port 8097 and its own home-screen tile. Needs elfldr on port 9021.",
-      "version": "v0.4.4",
+      "version": "v0.4.5",
       "category": "Utilities",
-      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
+      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
       "source": "https://github.com/quer3q/kraken-mount",
-      "last_update": "2026-12-02T15:01:14Z",
+      "last_update": "2026-12-10T14:09:02Z",
       "release_type": "stable"
     },
     {
@@ -594,13 +594,13 @@
       "id": "ampr-emu-ng",
       "name": "AMPR Emu NG",
       "file": "libSceAmpr.sprx",
-      "download": "https://github.com/quer3q/ampr-emu-ng/releases/download/v0.5.2/libSceAmpr.sprx",
+      "download": "https://github.com/quer3q/ampr-emu-ng/releases/download/v0.5.3/libSceAmpr.sprx",
       "description": "Hard fork of the APR Emu library (libSceAmpr.sprx) aimed at performance and stability with zstd and LZ4 converted games. Not a payload: copy libSceAmpr.sprx into the game's fakelib/ folder, mount the game with ShadowMountPlus and turn off its fakelib update setting.",
-      "version": "v0.5.2",
+      "version": "v0.5.3",
       "category": "Emulators",
-      "checksum": "149c46321d93d24cda4833c9892228bc1c3ae94cc623390a55360ce4d524d1d4",
+      "checksum": "742f22b7c9993d7ab2462c45aeccb12a8b511ed29d169793cf6b0414e31cd428",
       "source": "https://github.com/quer3q/ampr-emu-ng",
-      "last_update": "2026-12-05T11:10:37Z",
+      "last_update": "2026-12-10T13:44:41Z",
       "release_type": "stable"
     },
     {
