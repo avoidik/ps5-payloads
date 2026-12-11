@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-10T22:41:55.007Z",
+  "generated_at": "2026-12-11T15:04:41.787Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-13.1.26.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/ps5upload-13.1.26.elf",
+      "filename": "ps5upload-13.1.29.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v13.1.26",
+      "version": "v13.1.29",
       "category": "Utilities",
-      "checksum": "fdfd94e3ce1815476352b66e14280298053fa8e81c89e00716d1a81b6eec4191",
+      "checksum": "745acf8058655393d52f9d37195f9c962d86675ea4e17cfe67c399e43cf0930e",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-10T22:12:43Z",
+      "last_update": "2026-12-11T14:51:40Z",
       "release_type": "stable"
     },
     {
@@ -305,7 +305,7 @@
       "id": "gtavi-fps-unlocker",
       "name": "GTA VI FPS Unlocker",
       "filename": "GTAVI.UnlockFPS_v1.32.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
       "description": "Unlocks the 30 FPS cap in Grand Theft Auto VI, fixes game speed above 30 FPS and sets the internal render scale (TAA2U, or PSSR on PS5 Pro), in memory only. Load it before starting the game. For PPSA01547, PPSA29660 and PPSA38500, game version 01.002.001. Settings in /data/gtavi-unlockfps/fps.txt; expect higher CPU temperatures.",
       "version": "v1.32",
       "category": "Game Patches",
