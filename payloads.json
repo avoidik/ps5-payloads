@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-14T14:03:36.080Z",
+  "generated_at": "2026-12-15T13:55:35.702Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -279,13 +279,13 @@
       "id": "kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
       "description": "Minimalist game mounter: finds debug FPKG .pkg files and game folders (plain, or packed with zstd or LZ4) on the internal SSD and USB or extended drives and adds each to the home screen. Bundles ampr-emu-ng. Web panel on port 8097 and its own home-screen tile. Needs elfldr on port 9021.",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "Utilities",
-      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
+      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
       "source": "https://github.com/quer3q/kraken-mount",
-      "last_update": "2026-12-13T11:42:21Z",
+      "last_update": "2026-12-14T15:24:34Z",
       "release_type": "stable"
     },
     {
