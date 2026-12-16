@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-15T13:55:35.702Z",
+  "generated_at": "2026-12-16T08:33:07.676Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -331,13 +331,13 @@
       "id": "kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
       "description": "Next generation of kstuff, the kernel payload behind homebrew and fake package (FPKG) support, for firmware 1.00 to 13.60, including FPKG installation on 12.00 to 13.60. Beta.",
-      "version": "v1.04",
+      "version": "v1.05",
       "category": "Jailbreak",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
       "source": "https://github.com/EchoStretch/kstuff-ng",
-      "last_update": "2026-12-04T23:19:32Z",
+      "last_update": "2026-12-16T07:09:44Z",
       "release_type": "stable"
     },
     {
