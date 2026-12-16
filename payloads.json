@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-16T08:33:07.676Z",
+  "generated_at": "2026-12-16T21:03:20.795Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -227,13 +227,13 @@
       "id": "lz4-compression",
       "name": "LZ4 Compression Engine",
       "filename": "lz4-compression.elf",
-      "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.4/lz4-compression.elf",
+      "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.5/lz4-compression.elf",
       "description": "Engine of LZ4 Compression, which shrinks installed PS5 games on the console with LZ4 asset packs and .ffpfsc compression. Serves the LZ4 Compression app and a web page on port 5920. If the app doesn't start it by itself, load it here first, then open the app.",
-      "version": "v1.6.4",
+      "version": "v1.6.5",
       "category": "Utilities",
-      "checksum": "a7c1a956ebddfc92851822b7d0e71e22fa98fd69758bc17b77043b338bd495a4",
+      "checksum": "cf7966e243469ab345bf883802f3774ddbfd343ddf652e92c142f47a0e324b0a",
       "source": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression",
-      "last_update": "2026-10-26T02:34:12Z",
+      "last_update": "2026-12-16T20:19:38Z",
       "release_type": "stable"
     },
     {
@@ -465,13 +465,13 @@
       "id": "lz4-compression-app",
       "name": "LZ4 Compression",
       "file": "LZ4-Compression-PPSA99420.zip",
-      "download": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.4/LZ4-Compression-PPSA99420.zip",
+      "download": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.5/LZ4-Compression-PPSA99420.zip",
       "description": "The LZ4 Compression app (PPSA99420), which shrinks installed games on the console. Extract the zip and copy the PPSA99420 folder to /data/homebrew/ over FTP; ShadowMountPlus adds the tile. Needs the LZ4 Compression Engine payload. Updates itself, engine included.",
-      "version": "v1.6.4",
+      "version": "v1.6.5",
       "category": "Utilities",
-      "checksum": "29ed0b7d2a9f184c2fb3b83ddcf9af685eed784b5be5ac68dfd0cdfb079fd9a6",
+      "checksum": "f6f479ba71890ab2c912cac22d0c8b6630ebe8d275ff7b197318df2fc6a20f27",
       "source": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression",
-      "last_update": "2026-10-26T02:34:12Z",
+      "last_update": "2026-12-16T20:19:38Z",
       "release_type": "stable"
     },
     {
