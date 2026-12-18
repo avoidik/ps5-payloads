@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-18T12:44:19.371Z",
+  "generated_at": "2026-12-18T21:58:23.809Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-13.1.41.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
+      "filename": "ps5upload-13.1.43.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/ps5upload-13.1.43.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v13.1.41",
+      "version": "v13.1.43",
       "category": "Utilities",
-      "checksum": "e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c",
+      "checksum": "dfd8ddbdd8424e48acbf47c9f0463bdd09f8b8a050ab2c3622b2de72813e0251",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-18T09:29:01Z",
+      "last_update": "2026-12-18T21:40:02Z",
       "release_type": "stable"
     },
     {
@@ -451,14 +451,14 @@
     {
       "id": "ps5lm",
       "name": "PS5LM",
-      "file": "ps5lm-app-v0.11.0.zip",
-      "download": "https://github.com/cobanov/PS5LM/releases/download/v0.11.0/ps5lm-app-v0.11.0.zip",
+      "file": "ps5lm-app-v0.12.0.zip",
+      "download": "https://github.com/cobanov/PS5LM/releases/download/v0.12.0/ps5lm-app-v0.12.0.zip",
       "description": "Runs GGUF language models with llama.cpp on the console's GPU and serves them to your network on port 8081, with OpenAI and Anthropic compatible APIs, a browser chat page and a TV screen. Not a payload: extract the zip and copy the PPSA99575 folder to /data/homebrew/ over FTP. Needs kstuff-lite, etaHEN and ShadowMountPlus; firmware 7.00 to 13.60.",
-      "version": "v0.11.0",
+      "version": "v0.12.0",
       "category": "Utilities",
-      "checksum": "5421748f70080d212dfe99cfedb6bee3bc465eaea7883588497574490df5b42b",
+      "checksum": "c6e512fed9ae8a00dc89bef0e922d456f0f2b48a376720676890d155a12dd64b",
       "source": "https://github.com/cobanov/PS5LM",
-      "last_update": "2026-11-02T15:40:14Z",
+      "last_update": "2026-12-18T13:03:53Z",
       "release_type": "stable"
     },
     {
