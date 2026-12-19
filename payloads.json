@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-19T17:04:49.411Z",
+  "generated_at": "2026-12-19T21:17:46.708Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -344,7 +344,7 @@
       "id": "ps5-mvfg",
       "name": "ps5-mvfg (frame generation)",
       "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v0.9/auto-mvfg120.elf",
       "description": "Frame generation for the game at version 01.002.001: 40 to 120 fps on a 120 Hz screen, 30 to 60 otherwise, with MOTION, FSR3 or LSFG and built-in game patches. This auto-launcher build stays resident and arms every game launch until restart; send it with the game closed. Menu: L1 + R1 + touchpad. Needs kstuff; LSFG needs your own Lossless.dll in /data/ps5-lsfg/.",
       "version": "v0.9",
       "category": "Game Patches",
@@ -357,7 +357,7 @@
       "id": "ps5-mvfg-once",
       "name": "ps5-mvfg (frame generation, one launch)",
       "filename": "mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v0.9/mvfg120.elf",
       "description": "The same frame generation, menu and settings as the auto-launcher, but for one game launch only: send it with the game closed, then start the game. Needs kstuff; LSFG needs your own Lossless.dll in /data/ps5-lsfg/.",
       "version": "v0.9",
       "category": "Game Patches",
