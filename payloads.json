@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-23T22:55:45.112Z",
+  "generated_at": "2026-12-24T06:03:07.041Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-13.1.57.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
+      "filename": "ps5upload-14.0.0.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v13.1.57",
+      "version": "v14.0.0",
       "category": "Utilities",
-      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
+      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-23T19:25:46Z",
+      "last_update": "2026-12-24T05:54:35Z",
       "release_type": "stable"
     },
     {
@@ -266,13 +266,13 @@
       "id": "swanstationps5-disc-daemon",
       "name": "SwanStationPS5 Disc Daemon",
       "filename": "SwanStationPS5-DiscDaemon.elf",
-      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/SwanStationPS5-DiscDaemon.elf",
+      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.7/SwanStationPS5-DiscDaemon.elf",
       "description": "Optional companion of the SwanStationPS5 app: load it once per console start (with the app closed) and a PS1 disc put in a USB CD drive is installed with progress notifications and then started, without opening the app first.",
-      "version": "1.6.6",
+      "version": "1.6.7",
       "category": "Emulators",
-      "checksum": "f91922d10437855f177034aa14d75a58fb6473bfb4840dadf4e8eb91d515f4fd",
+      "checksum": "043d596708e4f90b16c8ae109a541583da3a50a1f7c9213ae098145efef4f1a7",
       "source": "https://github.com/darkxex/SwanStationPS5",
-      "last_update": "2026-11-17T00:19:29Z",
+      "last_update": "2026-12-24T03:09:14Z",
       "release_type": "stable"
     },
     {
@@ -607,13 +607,13 @@
       "id": "swanstationps5",
       "name": "SwanStationPS5",
       "file": "PPSA98510.zip",
-      "download": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/PPSA98510.zip",
+      "download": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.7/PPSA98510.zip",
       "description": "PlayStation 1 emulator app (PPSA98510) based on SwanStation, drawn on the GPU with Vulkan. Not a payload: extract the zip, copy the PPSA98510 folder to /data/homebrew/ over FTP, set its permissions to 777, and restart ShadowMountPlus. Games go in /data/SwanStationPS5/games/, one folder per game. Updates itself.",
-      "version": "1.6.6",
+      "version": "1.6.7",
       "category": "Emulators",
-      "checksum": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
+      "checksum": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
       "source": "https://github.com/darkxex/SwanStationPS5",
-      "last_update": "2026-11-17T00:19:29Z",
+      "last_update": "2026-12-24T03:09:14Z",
       "release_type": "stable"
     }
   ],
