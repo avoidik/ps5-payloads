@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-29T07:05:58.822Z",
+  "generated_at": "2026-12-29T19:57:13.598Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -73,15 +73,15 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-14.0.15.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
+      "filename": "ps5upload-14.0.17.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.17/ps5upload-14.0.17.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v14.0.15",
+      "version": "v14.0.17",
       "category": "Utilities",
-      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
+      "checksum": "820fba26c23a44b8e7983f9f82b63ea180c23d7c75f8d80ed0b37a2203034efd",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-29T04:19:10Z",
-      "release_type": "stable"
+      "last_update": "2026-12-29T19:55:47Z",
+      "release_type": "pre-release"
     },
     {
       "id": "shadowmountplus",
@@ -214,13 +214,13 @@
       "id": "neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
       "description": "Starts PS4 games without PS4 Pro support in Pro mode, so game patches can raise them to higher resolutions, up to native 4K; only useful for games that have a NeoEnabler patch. Load ps-patch-system first, then this, after every boot. Pick patches in the panel on port 8765 or in the Media tab.",
-      "version": "v0.8.1",
+      "version": "v0.9.0",
       "category": "Utilities",
-      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
       "source": "https://github.com/gasb07/NeoEnabler",
-      "last_update": "2026-12-27T17:52:35Z",
+      "last_update": "2026-12-29T19:53:43Z",
       "release_type": "stable"
     },
     {
