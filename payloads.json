@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-30T06:24:18.828Z",
+  "generated_at": "2026-12-30T19:31:08.255Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -20,14 +20,14 @@
     {
       "id": "ps5-account-tools",
       "name": "PS5 Account Tools",
-      "filename": "ps5-account-tools-v1.3.elf",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.3/ps5-account-tools-v1.3.elf",
+      "filename": "ps5-account-tools-v1.4.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.4/ps5-account-tools-v1.4.elf",
       "description": "Local account manager with a web interface on port 6769. Offline activation, fake PSN sign-in for features like Remote Play, and avatar changes.",
-      "version": "v1.3",
+      "version": "v1.4",
       "category": "Utilities",
-      "checksum": "1fab0ad19b8cea680935417b35d7263a62979a85dab6b5e8e20fd99ff3d9d91e",
+      "checksum": "a0ab0a3d9e091c408dfe646da66bf1886b2aa290cb929f4d09b871e524ebf407",
       "source": "https://github.com/MangoScango/ps5-account-tools",
-      "last_update": "2026-12-19T15:20:19Z",
+      "last_update": "2026-12-30T15:53:54Z",
       "release_type": "stable"
     },
     {
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-14.0.18.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
+      "filename": "ps5upload-14.0.20.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v14.0.18",
+      "version": "v14.0.20",
       "category": "Utilities",
-      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
+      "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2026-12-30T00:57:51Z",
+      "last_update": "2026-12-30T13:52:06Z",
       "release_type": "stable"
     },
     {
@@ -279,13 +279,13 @@
       "id": "kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
       "description": "Minimalist game mounter: finds debug FPKG .pkg files and game folders (plain, or packed with zstd or LZ4) on the internal SSD and USB or extended drives and adds each to the home screen. Bundles ampr-emu-ng. Web panel on port 8097 and its own home-screen tile. Needs elfldr on port 9021.",
-      "version": "v0.6.4",
+      "version": "v0.6.5",
       "category": "Utilities",
-      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
+      "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
       "source": "https://github.com/quer3q/kraken-mount",
-      "last_update": "2026-12-27T13:34:40Z",
+      "last_update": "2026-12-30T18:45:02Z",
       "release_type": "stable"
     },
     {
