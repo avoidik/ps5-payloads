@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2026-12-31T06:19:40.680Z",
+  "generated_at": "2026-12-31T19:50:10.303Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
   "payloads": [
@@ -491,13 +491,13 @@
       "id": "pegasus-dl-plus",
       "name": "Pegasus DL+",
       "file": "PPSA99998.ffpfsc",
-      "download": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.11/PPSA99998.ffpfsc",
+      "download": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.12/PPSA99998.ffpfsc",
       "description": "Native app (formerly the Pegasus DL payload): browse catalogs, queue downloads, extract archives and install packages on the PS5 with the controller. Copy PPSA99998.ffpfsc into your loader's homebrew folder (ShadowMountPlus mounts it), refresh and launch Pegasus DL+. Updates itself; sends app launch and reliability diagnostics.",
-      "version": "native-v2.0.11",
+      "version": "native-v2.0.12",
       "category": "Downloaders",
-      "checksum": "fe25f40eb2a51628fc88a44996b10ccc37cf7b179addfbd9af77fe96e995a4aa",
+      "checksum": "43b5a33425d124d31fcb75c61c071378ecd5291e2ecb9dcd6ddc9402ed309c61",
       "source": "https://github.com/pegasus-ps5/pegasus-dl",
-      "last_update": "2026-12-27T13:34:56Z",
+      "last_update": "2026-12-31T18:03:50Z",
       "release_type": "stable"
     },
     {
