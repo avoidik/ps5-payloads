@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2027-01-01T09:58:07.174Z",
+  "generated_at": "2027-01-01T10:00:13.317Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-fgng":{"name":"FGNG (frame generation)","description":"The next generation of ps5-mvfg: frame generation for the game at version 01.002.001 or 01.003.001, on PS5 and PS5 Pro, firmware up to 14.42. Send one build only, with the game closed (or put it in autoload); it applies to every game start until restart, and its settings are in the game's Settings menu (FGNG Settings). Coming from ps5-mvfg: take it out of autoload and restart the console first. Sends reports to its developers by default (turn off: Tools > Send Reports)."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."},"ps5sx3":{"name":"PS5SX3","description":"Unofficial port of the RPCS3 PS3 emulator (work in progress), for firmware up to 14.42. Needs kstuff, an ELF loader on port 9021 and your own PS3 firmware (PS3UPDAT.PUP, 4.92 or newer) at the top of a USB drive. Install: close PS5SX3, then copy the zip's PPSA99303 folder over /data/homebrew/PPSA99303 by FTP, keeping the rpcs3 folder already there (your games, saves and settings). The fast build is the same app compiled for more speed."}},
   "payloads": [
@@ -369,21 +369,6 @@
       "release_type": "stable",
       "group": "ps5-fgng",
       "variant": "LSFG 4"
-    },
-    {
-      "name": "Orbit Store (Beta)",
-      "filename": "orbit_store.elf",
-      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
-      "description": "A modern PS5 download manager with a native TV app, resumable downloads and phone controls.",
-      "version": "v1.9.7",
-      "category": "Utilities",
-      "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
-      "id": "orbit-store.orbit-store-beta",
-      "release_type": "stable",
-      "last_update": "2026-11-23T12:19:50Z",
-      "source": "https://github.com/saawant12/orbit-store-ps5",
-      "catalog": "Orbit Store",
-      "catalog_url": "https://raw.githubusercontent.com/saawant12/orbit-store-ps5/refs/heads/main/payloads.json"
     }
   ],
   "downloads": [
