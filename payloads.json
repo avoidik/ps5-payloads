@@ -1,6 +1,6 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2027-01-01T10:00:13.317Z",
+  "generated_at": "2027-01-01T19:51:34.487Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
   "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-fgng":{"name":"FGNG (frame generation)","description":"The next generation of ps5-mvfg: frame generation for the game at version 01.002.001 or 01.003.001, on PS5 and PS5 Pro, firmware up to 14.42. Send one build only, with the game closed (or put it in autoload); it applies to every game start until restart, and its settings are in the game's Settings menu (FGNG Settings). Coming from ps5-mvfg: take it out of autoload and restart the console first. Sends reports to its developers by default (turn off: Tools > Send Reports)."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."},"ps5sx3":{"name":"PS5SX3","description":"Unofficial port of the RPCS3 PS3 emulator (work in progress), for firmware up to 14.42. Needs kstuff, an ELF loader on port 9021 and your own PS3 firmware (PS3UPDAT.PUP, 4.92 or newer) at the top of a USB drive. Install: close PS5SX3, then copy the zip's PPSA99303 folder over /data/homebrew/PPSA99303 by FTP, keeping the rpcs3 folder already there (your games, saves and settings). The fast build is the same app compiled for more speed."}},
   "payloads": [
@@ -73,14 +73,14 @@
     {
       "id": "ps5upload",
       "name": "PS5 Upload Helper",
-      "filename": "ps5upload-14.0.23.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.23/ps5upload-14.0.23.elf",
+      "filename": "ps5upload-14.0.25.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf",
       "description": "Console-side helper for the PS5 Upload app on PC, Mac, Android or web. Resumable uploads, package installs, file and game management on port 9120. Enter the 6-digit code it shows in the app to pair. Keep the app and helper on the same version.",
-      "version": "v14.0.23",
+      "version": "v14.0.25",
       "category": "Utilities",
-      "checksum": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae",
+      "checksum": "a44529c230d455c837d1d706c5f3f2ea48ad5a2265906343bb185c9c41b9ec78",
       "source": "https://github.com/phantomptr/ps5upload",
-      "last_update": "2027-01-01T02:50:35Z",
+      "last_update": "2027-01-01T14:29:35Z",
       "release_type": "stable"
     },
     {
@@ -252,14 +252,14 @@
     {
       "id": "ps5-dump-forge",
       "name": "PS5 Dump Forge",
-      "filename": "ps5-dump-forge-0.7.3-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.3/ps5-dump-forge-0.7.3-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.4-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.4/ps5-dump-forge-0.7.4-ps5.elf",
       "description": "Converts and edits PS5 game dumps and images on the console: game folders, exfat, ffpkg, ffpfs, ffpfsc and FPKG, also straight from zip, 7z and rar, with transfers to other Forge instances and NAS shares (SMB, FTP, NFS). Open http://<PS5 IP>:8095 in any browser.",
-      "version": "v0.7.3",
+      "version": "v0.7.4",
       "category": "Utilities",
-      "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8",
+      "checksum": "fd1e790fe693349f082da0985e7df93c4ab446002007ecebde8cc577967cfc88",
       "source": "https://github.com/quer3q/ps5-dump-forge",
-      "last_update": "2026-12-27T15:38:16Z",
+      "last_update": "2027-01-01T15:38:03Z",
       "release_type": "stable"
     },
     {
@@ -330,14 +330,14 @@
     {
       "id": "kstuff-ng-p2k",
       "name": "kstuff-ng (p2k)",
-      "filename": "kstuff-ng-p2k-1.06.4.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "filename": "kstuff-ng-p2k-1.06.5.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
       "description": "Pharaoh2k's build of kstuff-ng for firmware 1.00 to 14.42, kept in sync with upstream, with extra fixes: DLC license repair and encrypted FPKG support, faster FPKG setup on boot and after rest mode on 11.60 to 13.60, and cleaner shutdown and rest mode handling. Load only one kstuff.",
-      "version": "v1.06-p2k.4",
+      "version": "v1.06-p2k.5",
       "category": "Jailbreak",
-      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
+      "checksum": "525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
-      "last_update": "2026-12-31T03:48:14Z",
+      "last_update": "2027-01-01T10:00:36Z",
       "release_type": "stable"
     },
     {
