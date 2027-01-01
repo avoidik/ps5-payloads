@@ -1,8 +1,8 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2027-01-01T09:38:10.765Z",
+  "generated_at": "2027-01-01T09:58:07.174Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
-  "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."},"ps5sx3":{"name":"PS5SX3","description":"Unofficial port of the RPCS3 PS3 emulator (work in progress), for firmware up to 14.42. Needs kstuff, an ELF loader on port 9021 and your own PS3 firmware (PS3UPDAT.PUP, 4.92 or newer) at the top of a USB drive. Install: close PS5SX3, then copy the zip's PPSA99303 folder over /data/homebrew/PPSA99303 by FTP, keeping the rpcs3 folder already there (your games, saves and settings). The fast build is the same app compiled for more speed."}},
+  "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-fgng":{"name":"FGNG (frame generation)","description":"The next generation of ps5-mvfg: frame generation for the game at version 01.002.001 or 01.003.001, on PS5 and PS5 Pro, firmware up to 14.42. Send one build only, with the game closed (or put it in autoload); it applies to every game start until restart, and its settings are in the game's Settings menu (FGNG Settings). Coming from ps5-mvfg: take it out of autoload and restart the console first. Sends reports to its developers by default (turn off: Tools > Send Reports)."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."},"ps5sx3":{"name":"PS5SX3","description":"Unofficial port of the RPCS3 PS3 emulator (work in progress), for firmware up to 14.42. Needs kstuff, an ELF loader on port 9021 and your own PS3 firmware (PS3UPDAT.PUP, 4.92 or newer) at the top of a USB drive. Install: close PS5SX3, then copy the zip's PPSA99303 folder over /data/homebrew/PPSA99303 by FTP, keeping the rpcs3 folder already there (your games, saves and settings). The fast build is the same app compiled for more speed."}},
   "payloads": [
     {
       "id": "legacyjb",
@@ -341,30 +341,34 @@
       "release_type": "stable"
     },
     {
-      "id": "ps5-mvfg",
-      "name": "ps5-mvfg (frame generation)",
-      "filename": "auto-mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v0.9/auto-mvfg120.elf",
-      "description": "Frame generation for the game at version 01.002.001: 40 to 120 fps on a 120 Hz screen, 30 to 60 otherwise, with MOTION, FSR3 or LSFG and built-in game patches. This auto-launcher build stays resident and arms every game launch until restart; send it with the game closed. Menu: L1 + R1 + touchpad. Needs kstuff; LSFG needs your own Lossless.dll in /data/ps5-lsfg/.",
-      "version": "v0.9",
+      "id": "ps5-fgng",
+      "name": "FGNG (frame generation)",
+      "filename": "ps5-fg-ng-1.0.1.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "description": "FGNG, the next generation of ps5-mvfg: frame generation with MOTION or FSR3, set up in the game's Settings menu (FGNG Settings). Send one build only, with the game closed; it applies to every game start until restart. Needs the game at version 01.002.001 or 01.003.001. Sends reports to its developers by default (turn off: Tools > Send Reports).",
+      "version": "v1.0.1",
       "category": "Game Patches",
-      "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e",
-      "source": "https://github.com/Swordpdf/ps5-mvfg",
-      "last_update": "2026-12-04T22:43:11Z",
-      "release_type": "stable"
+      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
+      "source": "https://github.com/Swordpdf/ps5-fgng",
+      "last_update": "2026-12-31T22:06:31Z",
+      "release_type": "stable",
+      "group": "ps5-fgng",
+      "variant": "MOTION + FSR3"
     },
     {
-      "id": "ps5-mvfg-once",
-      "name": "ps5-mvfg (frame generation, one launch)",
-      "filename": "mvfg120.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v0.9/mvfg120.elf",
-      "description": "The same frame generation, menu and settings as the auto-launcher, but for one game launch only: send it with the game closed, then start the game. Needs kstuff; LSFG needs your own Lossless.dll in /data/ps5-lsfg/.",
-      "version": "v0.9",
+      "id": "ps5-fgng-lsfg4",
+      "name": "FGNG (frame generation, LSFG 4)",
+      "filename": "ps5-fg-ng-1.0.1-lsfg4.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1-lsfg4.elf",
+      "description": "FGNG with Lossless Scaling's LSFG 4 in MOTION's place (4K output only, 30 to 120 on a 120 Hz screen), once you build its pack from your own Lossless Scaling and put it at /data/ps5-fg-ng/lsfg4.ngp; without the pack it works like the standard build. Send one build only, with the game closed. Needs the game at version 01.002.001 or 01.003.001. Sends reports to its developers by default (turn off: Tools > Send Reports).",
+      "version": "v1.0.1",
       "category": "Game Patches",
-      "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0",
-      "source": "https://github.com/Swordpdf/ps5-mvfg",
-      "last_update": "2026-12-04T22:43:11Z",
-      "release_type": "stable"
+      "checksum": "440004e937162c1edb1bcedadbc02d8006fed1320362539565e9eb4f8f8f025a",
+      "source": "https://github.com/Swordpdf/ps5-fgng",
+      "last_update": "2026-12-31T22:06:31Z",
+      "release_type": "stable",
+      "group": "ps5-fgng",
+      "variant": "LSFG 4"
     },
     {
       "name": "Orbit Store (Beta)",
