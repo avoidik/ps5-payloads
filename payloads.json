@@ -1,8 +1,8 @@
 {
   "name": "PS5 Payloads",
-  "generated_at": "2027-01-01T09:28:16.833Z",
+  "generated_at": "2027-01-01T09:38:10.765Z",
   "files_url": "https://avoidik.github.io/ps5-payloads/files/",
-  "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."}},
+  "groups": {"fan-target":{"name":"Fan Target","description":"Sets the fan controller's target temperature below the default 91C, with the automatic fan control left on. Runs in the background and restores the target if a game changes it. Use one variant only: lower targets make the fan react earlier and run faster; 85C is a good start."},"ps5-dump-forge-desktop":{"name":"PS5 Dump Forge (desktop)","description":"Desktop app and command-line tool of PS5 Dump Forge: convert and edit PS5 game dumps and images on a computer, transfer games to and from a console running Forge, and install Forge on a PS5 in one click. Nothing to install: unzip and run. Windows 10/11, macOS 11 or later, Linux with glibc 2.35 or later."},"ps5sx3":{"name":"PS5SX3","description":"Unofficial port of the RPCS3 PS3 emulator (work in progress), for firmware up to 14.42. Needs kstuff, an ELF loader on port 9021 and your own PS3 firmware (PS3UPDAT.PUP, 4.92 or newer) at the top of a USB drive. Install: close PS5SX3, then copy the zip's PPSA99303 folder over /data/homebrew/PPSA99303 by FTP, keeping the rpcs3 folder already there (your games, saves and settings). The fast build is the same app compiled for more speed."}},
   "payloads": [
     {
       "id": "legacyjb",
@@ -289,19 +289,6 @@
       "release_type": "stable"
     },
     {
-      "id": "noupdate",
-      "name": "NoUpdate",
-      "filename": "NoUpdate.elf",
-      "url": "https://github.com/zerodayofficial/NoUpdate/releases/download/v1.0.0/NoUpdate.elf",
-      "description": "Removes the \"Update Required\" block that can stop installed games from launching after the console has seen a game update, for the whole library at once. Patches the check in memory (reload after each reboot) and edits affected game metadata, backing up the originals first. Restart the console once after the first run.",
-      "version": "v1.0.0",
-      "category": "Utilities",
-      "checksum": "ff2443663899210b5a8aebf1fcac6c953d266f2ae10f2b8521866dce7df9d3cd",
-      "source": "https://github.com/zerodayofficial/NoUpdate",
-      "last_update": "2026-11-21T11:36:25Z",
-      "release_type": "stable"
-    },
-    {
       "id": "gtavi-fps-unlocker",
       "name": "GTA VI FPS Unlocker",
       "filename": "GTAVI.UnlockFPS_v1.32.elf",
@@ -338,6 +325,19 @@
       "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "last_update": "2026-12-26T22:21:05Z",
+      "release_type": "stable"
+    },
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng (p2k)",
+      "filename": "kstuff-ng-p2k-1.06.4.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "description": "Pharaoh2k's build of kstuff-ng for firmware 1.00 to 14.42, kept in sync with upstream, with extra fixes: DLC license repair and encrypted FPKG support, faster FPKG setup on boot and after rest mode on 11.60 to 13.60, and cleaner shutdown and rest mode handling. Load only one kstuff.",
+      "version": "v1.06-p2k.4",
+      "category": "Jailbreak",
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+      "last_update": "2026-12-31T03:48:14Z",
       "release_type": "stable"
     },
     {
@@ -615,6 +615,36 @@
       "source": "https://github.com/darkxex/SwanStationPS5",
       "last_update": "2026-12-24T03:09:14Z",
       "release_type": "stable"
+    },
+    {
+      "id": "ps5sx3",
+      "name": "PS5SX3",
+      "file": "PS5SX3-1.10.zip",
+      "download": "https://github.com/Swordpdf/PS5SX3/releases/download/v1.10/PS5SX3-1.10.zip",
+      "description": "",
+      "version": "v1.10",
+      "category": "Emulators",
+      "checksum": "c3bedd83b8cdb04d397ad925c3884669bd7d843b6f16e583162de01438dd7e70",
+      "source": "https://github.com/Swordpdf/PS5SX3",
+      "last_update": "2026-12-31T07:35:12Z",
+      "release_type": "stable",
+      "group": "ps5sx3",
+      "variant": "Standard"
+    },
+    {
+      "id": "ps5sx3-fast",
+      "name": "PS5SX3 (fast)",
+      "file": "PS5SX3-1.10-fast.zip",
+      "download": "https://github.com/Swordpdf/PS5SX3/releases/download/v1.10/PS5SX3-1.10-fast.zip",
+      "description": "",
+      "version": "v1.10",
+      "category": "Emulators",
+      "checksum": "31b15dd23e9d4f5f8269a545331dd1f6635ff58c24f7fa720952c8a5171ffef2",
+      "source": "https://github.com/Swordpdf/PS5SX3",
+      "last_update": "2026-12-31T07:35:12Z",
+      "release_type": "stable",
+      "group": "ps5sx3",
+      "variant": "Fast"
     }
   ],
   "links": [
