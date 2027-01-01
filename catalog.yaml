@@ -67,6 +67,15 @@ groups:
       control left on. Runs in the background and restores the target if a game changes it. Use one
       variant only: lower targets make the fan react earlier and run faster; 85C is a good start.
 
+  ps5sx3:
+    name: PS5SX3
+    description: >-
+      Unofficial port of the RPCS3 PS3 emulator (work in progress), for firmware up to 14.42. Needs
+      kstuff, an ELF loader on port 9021 and your own PS3 firmware (PS3UPDAT.PUP, 4.92 or newer) at
+      the top of a USB drive. Install: close PS5SX3, then copy the zip's PPSA99303 folder over
+      /data/homebrew/PPSA99303 by FTP, keeping the rpcs3 folder already there (your games, saves and
+      settings). The fast build is the same app compiled for more speed.
+
   ps5-dump-forge-desktop:
     name: PS5 Dump Forge (desktop)
     description: >-
@@ -616,20 +625,6 @@ payloads:
       repo: quer3q/kraken-mount
       asset: '^kraken-mount\.elf$'
 
-  - id: noupdate
-    name: NoUpdate
-    category: Utilities
-    description: >-
-      Removes the "Update Required" block that can stop installed games from launching after the
-      console has seen a game update, for the whole library at once. Patches the check in memory
-      (reload after each reboot) and edits affected game metadata, backing up the originals first.
-      Restart the console once after the first run.
-    extension: .elf
-    source:
-      type: github
-      repo: zerodayofficial/NoUpdate
-      asset: '^NoUpdate\.elf$'
-
   - id: gtavi-fps-unlocker
     name: GTA VI FPS Unlocker
     category: Game Patches
@@ -671,6 +666,19 @@ payloads:
       asset: '^kstuff\.elf$'
       prerelease: true
 
+  - id: kstuff-ng-p2k
+    name: kstuff-ng (p2k)
+    category: Jailbreak
+    description: >-
+      Pharaoh2k's build of kstuff-ng for firmware 1.00 to 14.42, kept in sync with upstream, with
+      extra fixes: DLC license repair and encrypted FPKG support, faster FPKG setup on boot and after
+      rest mode on 11.60 to 13.60, and cleaner shutdown and rest mode handling. Load only one kstuff.
+    extension: .elf
+    source:
+      type: github
+      repo: Pharaoh2k/kstuff-ng-p2k
+      asset: '^kstuff-ng-p2k-[\d.]+\.elf$'
+
   - id: ps5-mvfg
     name: ps5-mvfg (frame generation)
     category: Game Patches
@@ -697,3 +705,27 @@ payloads:
       type: github
       repo: Swordpdf/ps5-mvfg
       asset: '^mvfg120\.elf$'
+
+  - id: ps5sx3
+    name: PS5SX3
+    kind: download
+    group: ps5sx3
+    variant: Standard
+    category: Emulators
+    extension: .zip
+    source:
+      type: github
+      repo: Swordpdf/PS5SX3
+      asset: '^PS5SX3-[\d.]+\.zip$'
+
+  - id: ps5sx3-fast
+    name: PS5SX3 (fast)
+    kind: download
+    group: ps5sx3
+    variant: Fast
+    category: Emulators
+    extension: .zip
+    source:
+      type: github
+      repo: Swordpdf/PS5SX3
+      asset: '^PS5SX3-[\d.]+-fast\.zip$'
