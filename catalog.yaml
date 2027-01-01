@@ -104,11 +104,6 @@ links:
       external storage devices, secure file copying, archives, game images, a built-in text editor,
       and the ability to manually mount games from folders.
 
-external:
-  - name: Orbit Store
-    url: https://raw.githubusercontent.com/saawant12/orbit-store-ps5/refs/heads/main/payloads.json
-    homepage: https://github.com/saawant12/orbit-store-ps5
-
 payloads:
   - id: legacyjb
     name: LegacyJB

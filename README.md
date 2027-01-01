@@ -48,8 +48,8 @@ Projects that publish their own Payload Manager `payloads.json` can be included 
 
 ```yaml
 external:
-  - name: Orbit Store
-    url: https://raw.githubusercontent.com/saawant12/orbit-store-ps5/refs/heads/main/payloads.json
+  - name: Example Store
+    url: https://example.com/payloads.json
 ```
 
 Their payloads are added after ours, tagged with the catalog's `name`, and the site shows them on the **Other** tab. Each file is still downloaded and SHA-256 checked, and must match the catalog's own checksum if it gives one. Entries that aren't `.elf`/`.bin`, fail a check, or reuse a filename are skipped with a warning. A catalog that can't be downloaded fails the build.
@@ -66,7 +66,7 @@ Variants of one project can share a single card on the site, on the Main tab for
 
 `payloads.json` follows Payload Manager's custom repository format (version 0.6 and later). For each payload the generator writes:
 
-- **`id`:** the catalog id. Payload Manager installs each payload into a slot named after its id, and favorites and autoload follow that slot across updates, so an id should never change once published. Ids use only `a-z`, `0-9`, `.`, `_` and `-`. External entries get their catalog's name as a prefix (e.g. `orbit-store.orbit-store-beta`), so they can't clash with ours.
+- **`id`:** the catalog id. Payload Manager installs each payload into a slot named after its id, and favorites and autoload follow that slot across updates, so an id should never change once published. Ids use only `a-z`, `0-9`, `.`, `_` and `-`. External entries get their catalog's name as a prefix (e.g. `example-store.some-payload`), so they can't clash with ours.
 - **`last_update`:** the release date, which Payload Manager uses to break ties between equal versions.
 - **`source`:** the upstream project page.
 - **`checksum`:** always present. Payload Manager verifies every download against it.
